@@ -1,16 +1,25 @@
-## Hi there 👋
+# 🧪 Welcome to my Digital Lab!
 
-<!--
-**zunathi-gif/zunathi-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm an aspiring Data Analyst with a background in Chemistry, currently exploring the world of data, technology and problem-solving.
 
-Here are some ideas to get you started:
+### 🖥️ Currently learning
+- SQL and Python
+- Developing data analytics projects
+- Exploring data visualisation and business intelligence
+- Building my data analytics portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 My Toolkit
+- SQL
+- Python
+- Excel
+- Git & GitHub
+
+### 🧬 A little about me
+I enjoy investigating problems, finding patterns and turning information into meaningful insights. I'm currently transitioning from Chemistry into Data Analytics.
+
+### 📡 Find me around the web
+- LinkedIn: www.linkedin.com/in/unathi-zwane-1628552ab
+- GitHub: You're already here!
+
+---
+*Thanks for visiting my little corner of the internet. More experiments coming soon!*
